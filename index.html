@@ -1,0 +1,281 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="University Student Activity Management Portal for exploring events and registering for activities.">
+
+    <meta name="author" content="Student">
+    <title>CampusConnect | Student Activity Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container">
+            <h1>CampusConnect</h1>
+            <p>Your University. Your Activities. Your Community.</p>
+        </div>
+
+        <!-- Navigation -->
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#events">Upcoming Events</a></li>
+                <li><a href="#activities">Activities</a></li>
+                <li><a href="#registration">Register</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main id="home">
+
+        <!-- Welcome Section -->
+        <section class="hero" aria-labelledby="welcome-heading">
+            <div class="container">
+                <h2 id="welcome-heading">Welcome to CampusConnect!</h2>
+                <p>
+                    Discover exciting university events, participate in
+                    activities, develop new skills and connect with fellow
+                    students.
+                </p>
+                <a class="btn" href="#events">Explore Events</a>
+            </div>
+        </section>
+
+        <!-- Events Section -->
+        <section id="events" class="container">
+            <h2>Upcoming University Events</h2>
+
+            <div class="event-grid">
+
+                <article class="event-card">
+                    <h3>Technical Symposium</h3>
+                    <p><strong>Date:</strong> 15 December 2026</p>
+                    <p><strong>Venue:</strong> Main Auditorium</p>
+                    <p>
+                        Participate in technical competitions,
+                        coding challenges and project exhibitions.
+                    </p>
+                </article>
+
+                <article class="event-card">
+                    <h3>Annual Cultural Fest</h3>
+                    <p><strong>Date:</strong> 20 December 2026</p>
+                    <p><strong>Venue:</strong> University Ground</p>
+                    <p>
+                        Celebrate creativity through music, dance,
+                        drama and cultural performances.
+                    </p>
+                </article>
+
+                <article class="event-card">
+                    <h3>Sports Meet</h3>
+                    <p><strong>Date:</strong> 28 December 2026</p>
+                    <p><strong>Venue:</strong> Sports Complex</p>
+                    <p>
+                        Join exciting indoor and outdoor sports
+                        competitions with other students.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Activities Section -->
+        <section id="activities" class="container activities">
+            <h2>University Activities</h2>
+
+            <article>
+                <h3>Technical Clubs</h3>
+                <p>
+                    Join coding clubs, robotics teams and innovation
+                    communities to improve technical knowledge.
+                </p>
+            </article>
+
+            <article>
+                <h3>Cultural Clubs</h3>
+                <p>
+                    Explore music, dance, photography and other
+                    creative activities.
+                </p>
+            </article>
+
+            <article>
+                <h3>Social Service</h3>
+                <p>
+                    Participate in volunteering, environmental
+                    awareness and community service programs.
+                </p>
+            </article>
+        </section>
+
+        <!-- Aside Section -->
+        <aside class="announcement container">
+            <h2>Important Announcement</h2>
+            <p>
+                Students are encouraged to register for upcoming
+                university activities before the registration deadline.
+            </p>
+        </aside>
+
+        <!-- Registration Section -->
+        <section id="registration" class="container registration">
+            <h2>Student Event Registration</h2>
+
+            <p>
+                Fill out the form below to register for university activities.
+                All fields marked with * are required.
+            </p>
+
+            <form id="registrationForm">
+
+                <div class="form-group">
+                    <label for="fullname">Full Name *</label>
+                    <input
+                        type="text"
+                        id="fullname"
+                        name="fullname"
+                        autocomplete="name"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        autocomplete="email"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="studentid">Student ID *</label>
+                    <input
+                        type="text"
+                        id="studentid"
+                        name="studentid"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="department">Department *</label>
+                    <select id="department" name="department" required>
+                        <option value="">Select Department</option>
+                        <option value="CSE">Computer Science</option>
+                        <option value="ECE">Electronics</option>
+                        <option value="EEE">Electrical Engineering</option>
+                        <option value="MECH">Mechanical Engineering</option>
+                        <option value="CIVIL">Civil Engineering</option>
+                    </select>
+                </div>
+
+                <fieldset>
+                    <legend>Year of Study *</legend>
+
+                    <label>
+                        <input type="radio" name="year" value="1st Year" required>
+                        First Year
+                    </label>
+
+                    <label>
+                        <input type="radio" name="year" value="2nd Year">
+                        Second Year
+                    </label>
+
+                    <label>
+                        <input type="radio" name="year" value="3rd Year">
+                        Third Year
+                    </label>
+
+                    <label>
+                        <input type="radio" name="year" value="4th Year">
+                        Fourth Year
+                    </label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Select Activities *</legend>
+
+                    <label>
+                        <input type="checkbox" name="activities" value="Technical">
+                        Technical Events
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="activities" value="Cultural">
+                        Cultural Events
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="activities" value="Sports">
+                        Sports
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="activities" value="Social Service">
+                        Social Service
+                    </label>
+                </fieldset>
+
+                <div class="form-group">
+                    <label for="event">Preferred Event *</label>
+                    <select id="event" name="event" required>
+                        <option value="">Choose an Event</option>
+                        <option value="Technical Symposium">Technical Symposium</option>
+                        <option value="Cultural Fest">Cultural Fest</option>
+                        <option value="Sports Meet">Sports Meet</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="comments">Additional Comments</label>
+                    <textarea
+                        id="comments"
+                        name="comments"
+                        rows="4"
+                        placeholder="Enter your interests or special requirements..."
+                    ></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label class="consent">
+                        <input type="checkbox" name="consent" required>
+                        I confirm that the information provided is correct. *
+                    </label>
+                </div>
+
+                <button type="submit" class="btn">Submit Registration</button>
+
+                <p id="formMessage" role="status" aria-live="polite"></p>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <p>Email: activities@university.edu</p>
+            <p>Phone: +91 98765 43210</p>
+            <p>&copy; 2026 CampusConnect. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

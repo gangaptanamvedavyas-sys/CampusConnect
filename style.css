@@ -1,0 +1,256 @@
+
+/* General styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #243047;
+    background-color: #f4f7fc;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Header */
+.site-header {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding-top: 25px;
+}
+
+.site-header h1 {
+    font-size: 2.3rem;
+}
+
+nav {
+    background-color: #1e40af;
+    margin-top: 20px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+}
+
+nav a:hover {
+    background-color: #172554;
+    text-decoration: underline;
+}
+
+/* Keyboard accessibility */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #f59e0b;
+    outline-offset: 3px;
+}
+
+/* Hero */
+.hero {
+    background: linear-gradient(135deg, #1e40af, #6366f1);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.hero h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background-color: #f59e0b;
+    color: #172554;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #fbbf24;
+}
+
+/* Sections */
+section.container {
+    padding-top: 45px;
+    padding-bottom: 25px;
+}
+
+section h2,
+.announcement h2 {
+    color: #1e40af;
+    margin-bottom: 20px;
+}
+
+/* Event cards */
+.event-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.event-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    border-top: 5px solid #3b82f6;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.event-card h3 {
+    color: #1e40af;
+    margin-bottom: 12px;
+}
+
+/* Activities */
+.activities article {
+    background-color: white;
+    padding: 18px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+.activities h3 {
+    color: #1e40af;
+}
+
+/* Announcement */
+.announcement {
+    background-color: #dbeafe;
+    padding: 25px;
+    border-left: 5px solid #2563eb;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+/* Registration form */
+.registration {
+    max-width: 800px;
+}
+
+.registration form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    margin-top: 20px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label,
+fieldset label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+input:not([type="radio"]):not([type="checkbox"]),
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #94a3b8;
+    border-radius: 5px;
+    font: inherit;
+}
+
+fieldset {
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+legend {
+    font-weight: bold;
+    padding: 0 8px;
+}
+
+fieldset label,
+.consent {
+    font-weight: normal;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    margin-right: 8px;
+    accent-color: #1e40af;
+}
+
+textarea {
+    resize: vertical;
+}
+
+#formMessage {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #166534;
+}
+
+/* Footer */
+footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+    margin-top: 50px;
+}
+
+footer h2 {
+    margin-bottom: 12px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .event-grid {
+        grid-template-columns: 1fr;
+    }
+
+    nav ul {
+        flex-direction: column;
+    }
+
+    .site-header h1 {
+        font-size: 1.8rem;
+    }
+
+    .registration form {
+        padding: 18px;
+    }
+}
